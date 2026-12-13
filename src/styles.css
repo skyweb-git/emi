@@ -190,13 +190,6 @@ a:focus-visible {
   overflow: visible;
 }
 
-.menu--pinned {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-}
-
 .menu--pinned.menu--logo {
   padding-left: 148px;
 }
@@ -230,13 +223,7 @@ a:focus-visible {
   width: auto;
 }
 
-.menu--hidden {
-  transform: translateY(-120%);
-  pointer-events: none;
-}
-
 .menu {
-  position: relative;
   isolation: isolate;
   font-family: var(--font-sub);
   display: flex;
@@ -270,6 +257,18 @@ a:focus-visible {
   );
   backdrop-filter: blur(40px) saturate(1.6);
   -webkit-backdrop-filter: blur(40px) saturate(1.6);
+}
+
+.menu.menu--pinned {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.menu.menu--hidden {
+  transform: translateY(-120%);
+  pointer-events: none;
 }
 
 .menu a,
